@@ -1,0 +1,7 @@
+/* Replace these three lines: */
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */
+
+/* With this single line: */
+@import "tailwindcss";
